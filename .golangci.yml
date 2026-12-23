@@ -1,0 +1,10 @@
+version: "2"
+
+# Keep the rules golangci-lint v1 applied by default.
+linters:
+  settings:
+    staticcheck:
+      checks: ["all", "-ST*", "-QF*"]
+  exclusions:
+    presets:
+      - std-error-handling
